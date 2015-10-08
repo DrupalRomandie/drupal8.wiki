@@ -4,7 +4,8 @@ Dans un répertoire vide, créer un fichier composer.json
 
     {
         "require": {
-            "drupal/drupal": "8.0.0-beta15"
+            "composer/installers": "^1.0.20",
+            "drupal/core": "8.0.0-rc1"
         },
         "minimum-stability": "dev"
     }
